@@ -1,8 +1,8 @@
 {
-	"Name": "June tourney balancing  ",
-	"Version": 1779395766,
+	"Name": "Return tourney balancing  ",
+	"Version": 1797222773,
 	"MaxPerkRepetition": 1,
-	"GlobalNotes": "Surv teams can choose between having 1 deli or 1 shoulder per surv team against high tier/M2/Multi-Power",
+	"GlobalNotes": "Teams can choose between having 1 deli OR 1 shoulder per surv team against high tier/M2/Multi-Power",
 	"Tiers": [
 		{
 			"Name": "General",
@@ -11,6 +11,8 @@
 				"0",
 				"285",
 				"5",
+				"324",
+				"9",
 				"10",
 				"11",
 				"14",
@@ -19,45 +21,64 @@
 				"18",
 				"247",
 				"19",
+				"318",
+				"20",
+				"73",
 				"22",
 				"25",
+				"60",
 				"246",
 				"301",
 				"286",
 				"288",
+				"312",
+				"33",
 				"108",
 				"43",
 				"303",
+				"268",
+				"267",
 				"46",
+				"48",
 				"49",
+				"51",
 				"294",
 				"262",
-				"54",
 				"274",
 				"252",
+				"59",
 				"62",
+				"313",
 				"66",
 				"269",
 				"72",
 				"74",
 				"295",
+				"75",
+				"77",
 				"79",
 				"81",
 				"84",
 				"86",
-				"93",
+				"281",
+				"94",
 				"96",
 				"296",
+				"320",
 				"99",
 				"100",
 				"103",
+				"325",
 				"105",
+				"109",
 				"263",
+				"114",
 				"302",
 				"305",
 				"290",
 				"287",
 				"120",
+				"122",
 				"126",
 				"304",
 				"254",
@@ -69,7 +90,10 @@
 				"270",
 				"134",
 				"136",
+				"138",
 				"140",
+				"315",
+				"146",
 				"147",
 				"149",
 				"150",
@@ -81,25 +105,29 @@
 				"299",
 				"176",
 				"177",
-				"291",
 				"178",
 				"180",
 				"182",
 				"183",
 				"243",
+				"188",
+				"323",
 				"195",
+				"200",
 				"204",
 				"278",
 				"205",
+				"208",
 				"284",
 				"211",
 				"212",
 				"292",
 				"214",
 				"216",
+				"218",
 				"272",
-				"219",
 				"298",
+				"311",
 				"225",
 				"227",
 				"231",
@@ -3961,8 +3989,7 @@
 				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				6
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -4270,7 +4297,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"6"
+				"49"
 			],
 			"BalanceTiers": [
 				0
@@ -4666,6 +4693,296 @@
 						8,
 						9
 					]
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": [
+						0,
+						1,
+						2
+					]
+				}
+			},
+			"SurvivorOfferings": [
+				0,
+				2,
+				5
+			],
+			"KillerOfferings": [
+				5
+			]
+		},
+		{
+			"Name": "The Slasher",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				"49"
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [
+				844,
+				852,
+				853,
+				854,
+				855,
+				856,
+				857,
+				858
+			],
+			"ItemWhitelist": [
+				0,
+				5,
+				9,
+				32
+			],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": [
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				},
+				"Med-Kit": {
+					"Addons": [
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": [
+						0,
+						1,
+						2
+					]
+				}
+			},
+			"SurvivorOfferings": [
+				0,
+				2,
+				5
+			],
+			"KillerOfferings": [
+				5
+			]
+		},
+		{
+			"Name": "The Judgment",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				"1"
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [
+				868,
+				873,
+				872,
+				875,
+				876,
+				877,
+				878,
+				874
+			],
+			"ItemWhitelist": [
+				0,
+				5,
+				9,
+				32
+			],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": [
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				},
+				"Med-Kit": {
+					"Addons": [
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": [
+						0,
+						1,
+						2
+					]
+				}
+			},
+			"SurvivorOfferings": [
+				0,
+				2,
+				5
+			],
+			"KillerOfferings": [
+				5
+			]
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				"33"
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [
+				897,
+				898,
+				895,
+				888,
+				889,
+				886
+			],
+			"ItemWhitelist": [
+				0,
+				5,
+				9,
+				32
+			],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": [
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12
+					]
+				},
+				"Med-Kit": {
+					"Addons": [
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				},
+				"Toolbox": {
+					"Addons": []
 				},
 				"Key": {
 					"Addons": []
