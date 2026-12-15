@@ -1,8 +1,8 @@
 {
-	"Name": "Return tourney balancing  ",
-	"Version": 1797222773,
+	"Name": "Return tourney balancing2",
+	"Version": 1797325769,
 	"MaxPerkRepetition": 1,
-	"GlobalNotes": "Teams can choose between having 1 deli OR 1 shoulder per surv team against high tier/M2/Multi-Power",
+	"GlobalNotes": "Teams can choose between having 1 deli OR 1 shoulder per surv team against high tier",
 	"Tiers": [
 		{
 			"Name": "General",
@@ -252,7 +252,16 @@
 		},
 		{
 			"Name": "M2",
-			"SurvivorIndvPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"8",
+				"34",
+				"38",
+				"76",
+				"80",
+				"90",
+				"275",
+				"36"
+			],
 			"KillerIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
@@ -291,7 +300,16 @@
 		},
 		{
 			"Name": "Multi-Power",
-			"SurvivorIndvPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"8",
+				"34",
+				"38",
+				"76",
+				"80",
+				"90",
+				"275",
+				"36"
+			],
 			"KillerIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
@@ -939,7 +957,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				4
+				5
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1681,7 +1699,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				5
+				4
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -2306,7 +2324,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				4
+				2
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -2518,7 +2536,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				1
+				6
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -3565,7 +3583,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"1"
+				"33"
 			],
 			"BalanceTiers": [
 				0
@@ -3887,7 +3905,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				2
+				4
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -3989,7 +4007,8 @@
 				0
 			],
 			"SurvivorBalanceTiers": [
-				0
+				0,
+				6
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -4825,7 +4844,8 @@
 				0
 			],
 			"SurvivorBalanceTiers": [
-				0
+				0,
+				1
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -4922,7 +4942,8 @@
 				0
 			],
 			"SurvivorBalanceTiers": [
-				0
+				0,
+				6
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
