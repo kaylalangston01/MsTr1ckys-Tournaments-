@@ -1,6 +1,6 @@
 {
-	"Name": "Return tourney balancing2",
-	"Version": 1797325769,
+	"Name": "Return tourney balancing3",
+	"Version": 1797482528,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Teams can choose between having 1 deli OR 1 shoulder per surv team against high tier",
 	"Tiers": [
@@ -1166,7 +1166,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				4
+				3
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1270,7 +1270,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				5
+				6
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1377,7 +1377,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				3
+				5
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1699,7 +1699,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				4
+				5
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -2536,7 +2536,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				6
+				1
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -2747,7 +2747,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				4
+				3
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -3167,7 +3167,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				6
+				4
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -3590,7 +3590,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				1
+				4
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -4533,7 +4533,7 @@
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				6
+				4
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -4747,7 +4747,8 @@
 				0
 			],
 			"SurvivorBalanceTiers": [
-				0
+				0,
+				2
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
