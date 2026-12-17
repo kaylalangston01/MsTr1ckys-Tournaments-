@@ -1,6 +1,6 @@
 {
-	"Name": "Return tourney balancing3",
-	"Version": 1797482528,
+	"Name": "Return tourney balancing4",
+	"Version": 1797502363,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Teams can choose between having 1 deli OR 1 shoulder per surv team against high tier",
 	"Tiers": [
@@ -44,6 +44,7 @@
 				"51",
 				"294",
 				"262",
+				"55",
 				"274",
 				"252",
 				"59",
